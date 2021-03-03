@@ -1,0 +1,3 @@
+### Teil 1: Technische Grundlagen der Token-Ökonomie
+
+Dieser erste Teil gibt eine Einführung in Kryptografie und Nutzerzentrierte Identitäten als Grundbaustein von Blockchain- und anderen Web3-Netzwerken. Der Fokus liegt in diesem Teil des Buchs auf den grundlegenden technischen Bausteinen und dem aktuellen Stand der Technik, ohne allzu tief in die Details zu gehen. Jedes Blockchain-Protokoll hat seine Besonderheiten, Details würden den Rahmen dieses Buchs bei Weitem sprengen. Jene Leser, die mehr über die technischen Details erfahren möchten, finden weiterführende Literatur jeweils am Ende des Kapitels oder in den Fussnoten.

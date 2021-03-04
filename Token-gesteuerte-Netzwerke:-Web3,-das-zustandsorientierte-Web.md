@@ -1,5 +1,3 @@
-# Token-gesteuerte Netzwerke: Web3, das zustandsorientierte Web
-
 **_Wenn wir davon ausgehen, dass das WWW Informationen und das Web2 Interaktionen revolutioniert hat, so hat das Web3 das Potenzial den Werteaustausch und das Vertragswesen grundlegend zu verändern. Blockchain-Netzwerke als treibende Kraft in diesem Web3 verändern die Datenstrukturen im Backend des Internets, indem sie eine universelle Zustandsebene einführen, die gemeinschaftlich von allen Netzwerkakteuren betrieben werden._**
 ~
 

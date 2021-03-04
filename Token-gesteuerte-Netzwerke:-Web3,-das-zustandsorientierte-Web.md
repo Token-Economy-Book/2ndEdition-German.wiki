@@ -16,28 +16,17 @@ Blockchain-Netzwerke, als Rückgrat des Web3, definieren die Datenstrukturen im 
 An der Oberfläche des Internets wird sich für den durchschnittlichen Nutzer trotzdem nicht viel ändern. Während das Web2 eine Frontend-Revolution war, kann das Web3 als Backend-Revolution bezeichnet werden. Das Web3 subsumiert hierbei eine Reihe von Protokollen mit unterschiedlichen Aufgaben – und Blockchain-Netzwerke repräsentieren das zentrale Nervensystem dieses Web3. Sie kombinieren die Logik des Internets mit der Logik des einzelnen Computers. Das Web3 ist der nächste große Paradigmenwechsel in der Entwicklung von Computern und Internet, wo potenziell alle Funktionen eines Computers dezentralisiert werden könnten.
 
 
+***
+![Geschichte des Webs](https://github.com/Token-Economy-Book/GermanTranslation/blob/main/grafiken/13-GeschichteDesWebs.png) 
+***
 
+***
 
+***
+![Zentral vs Verteilt](https://github.com/Token-Economy-Book/GermanTranslation/blob/main/grafiken/10-ZentralVerteilt.png) 
+***
 
-<p id="gdcalert1" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image1.jpg). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert2">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image1.jpg "image_tooltip")
-
-
-
-
-<p id="gdcalert2" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image2.jpg). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert3">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image2.jpg "image_tooltip")
-
-
-
-### 
-
-
-### Zustandsorientierte Protokolle {#zustandsorientierte-protokolle}
+### Zustandsorientierte Protokolle
 
 Das Internet, das wir heute nutzen, hat keinen eigenen Mechanismus, um das, was die Informatik als Zustand bezeichnet, zu übertragen – also den Status darüber wer wer ist, wer was besitzt und wer das Recht hat, was zu tun. Die Fähigkeit, den Status digitaler Werte direkt, einfach und effizient zu übertragen, ist aber entscheidend für effiziente Märkte und unser Finanzsystem. Ohne einen einheitlichen Status im Internet können wir keinen Wert übertragen, ohne dass zentrale Institutionen als Clearingstellen dieser Werte fungieren.
 
@@ -52,7 +41,7 @@ Mit der Erfindung des Bitcoin-Protokolls wurde ein System geschaffen, mit dem nu
 Das Web3 ist deswegen ein Wendepunkt, da es Anwendungen ermöglicht, die auf einer öffentlichen Infrastruktur wie einem Blockchain-Netzwerk laufen, das gemeinschaftlich verwaltet wird. Nutzer haben in diesem neuen dezentralen Web erstmals die Möglichkeit, die Inhalte dieser Anwendungen, deren Logik und damit ihre Daten direkt zu beeinflussen und zu steuern. Blockchain-Netzwerke wie das Bitcoin-Netzwerk sind jedoch nur das Rückgrat und der Ausgangspunkt, aber nicht das einzige Protokoll in diesem neuen dezentralen Web. Viele Entwickler und Unternehmer weltweit konzipieren derzeit eine Vielzahl alternativer Blockchain-Netzwerke und ergänzender Protokolle für das Web3.
 
 
-### Web3-Stack {#web3-stack}
+### Web3-Stack
 
 Der Begriff Blockchain wird häufig als Synonym für das Web3 oder andere dezentrale Protokolle verwendet, zumindest von der breiten Öffentlichkeit und manchen Journalisten. Um das Web vollständig zu dezentralisieren, ist aber eine Vielzahl weiterer Protokolle erforderlich. Blockchain-Netzwerke und andere Distributed Ledger Systeme repräsentieren lediglich den dezentralen Prozessor oder die Rechenleistung für dezentralen Anwendungen. Dezentrale Anwendungen erfordern aber mehr als ein Blockchain-Netzwerk. Andere wichtige Funktionen für die Verwaltung dezentraler Anwendungen sind etwa die Datenspeicherung, der Nachrichtenaustausch sowie externe Daten, die erforderlich sind. Externe Daten werden von Oracle-Services bereitgestellt (siehe Kapitel „Smart Contracts“). 
 
@@ -66,15 +55,9 @@ Web3-Anwendungen interagieren typischerweise mit Netzwerkknoten, die vorab unbek
 
 Da dezentrale Architekturen robuster sind als ihre zentralen Web2-Vorgänger, sind sie in vielen Fällen fehlertoleranter und resistenter gegenüber Angriffen als aktuelle Webarchitekturen. Sie sind allerdings auch langsamer. Der Spagat zwischen Dezentralisierung, Sicherheit und Geschwindigkeit ist eine Herausforderung, die schwer zu meistern ist (siehe Anhang, „Skalierbarkeit“). Obwohl es wahrscheinlich ist, dass die Zukunft des Internets stärker dezentralisiert sein wird, bedeutet das nicht, dass zentrale Datenarchitekturen gänzlich abgeschafft werden. Zentralisierte Systeme haben, je nach Anwendungsfall, auch Vorteile und werden nicht von heute auf morgen verschwinden. Dezentralität kann außerdem nicht als absoluter Begriff verwendet werden. Das Web3 wird zwar dezentraler organisiert und verwaltet als das bisherige Internet, gesteuert wird es aber zentral, nämlich durch die jeweiligen Netzwerkprotokolle. Diese Web3-Netzwerke sind zwar geografisch und physisch dezentral organisiert, sie sind aber in ihrer Betriebslogik durch das Netzwerkprotokoll stark zentralisiert. Notwendige Protokoll-Updates erfordern, dass sich die Mehrheit der Netzwerkakteure darüber einigt, wie die neuen Protokollregeln aussehen sollen, und einheitliche Meinungen sind schwer zu erreichen (siehe Kapitel „Dezentrale autonome Organisationen (DAOs)” und “Governance: Steuerung von DAOs“).
 
-
-
-
-
-<p id="gdcalert3" ><span style="color: red; font-weight: bold">>>>>>  gd2md-html alert: inline image link here (to images/image3.jpg). Store image on your image server and adjust path/filename/extension if necessary. </span><br>(<a href="#">Back to top</a>)(<a href="#gdcalert4">Next alert</a>)<br><span style="color: red; font-weight: bold">>>>>> </span></p>
-
-
-![alt_text](images/image3.jpg "image_tooltip")
-
+***
+![Web2 vs Web3](https://github.com/Token-Economy-Book/GermanTranslation/blob/main/grafiken/15-Web2vsWeb3.png) 
+***
 
 
 ### Dezentrale Anwendungen im Web3 {#dezentrale-anwendungen-im-web3}
@@ -102,7 +85,7 @@ Blockchain-Netzwerke und andere Distributed Ledger Systeme repräsentieren ledig
 ~
 
 
-### Quellen und weiterführende Literatur {#quellen-und-weiterführende-literatur}
+### Quellen und weiterführende Literatur
 
 * Benet, Juan: “IPFS – Content Addressed, Versioned, P2P File System (DRAFT 3)”: https://ipfs.io/ipfs/QmR7GSQM93Cx5eAg6a6yRzNde1FQv7uL6X1o4k7zrJa3LX/ipfs.draft3.pdf
 * Ehrsam, Fred; “The dApp Developer Stack: The Blockchain Industry Barometer”, Apr 30, 2017:

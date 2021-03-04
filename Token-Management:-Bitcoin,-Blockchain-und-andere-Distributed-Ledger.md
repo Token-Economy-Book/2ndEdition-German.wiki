@@ -83,14 +83,11 @@ Bitcoin ist ein weltweites Netzwerk und hat als solches Netzwerklatenzen. Latenz
 
 Obwohl Manipulation prinzipiell möglich ist, ist sie durch den Proof-of-Work-Mechanismus praktisch nicht durchführbar, da dafür eine große Menge an Rechenleistung benötigt wird, was teuer ist. Theoretisch wäre eine Manipulation des Netzwerks mit einem 51-%-Angriff möglich, indem es einem Angreifer gelingt, über 50 % der Miner zu stellen. In der zehnjährigen Geschichte des Bitcoin-Netzwerks war keine Manipulation durch externe Angreifer erfolgreich. Aufgrund der Rechenintensität dieses Prozesses ist das Bitcoin-Netzwerk auch sehr energieintensiv. Um ein besseres Verständnis dafür zu bekommen, wie hoch die Kosten für die Manipulation einer Transaktion wären, liefern diese Websites in Echtzeit Informationen dazu:
 
-
-# ~ \
-Onlinetool, um zu sehen, was es kosten würde, Bitcoin anzugreifen: \
+* Onlinetool, um zu sehen, was es kosten würde, Bitcoin anzugreifen: \
 [https://gobitcoin.io/tools/cost-51-attack \
-](https://gobitcoin.io/tools/cost-51-attack/.) \
-Onlinetool, um zu sehen, was es kosten würde, verschiedene Blockketten anzugreifen:[  \
-https://www.crypto51.app](https://www.crypto51.app/) \
-~
+](https://gobitcoin.io/tools/cost-51-attack/.)
+* Onlinetool, um zu sehen, was es kosten würde, verschiedene Blockketten anzugreifen:[  \
+https://www.crypto51.app](https://www.crypto51.app/)
 
 Ein erfolgreicher 51-%-Angriff könnte folgende Auswirkungen haben: (i) Das Rückgängigmachen eigener Transaktionen, um Tokens doppelt ausgeben zu können. Je älter eine Transaktion ist, desto teurer wird so ein Manipulationsversuch. (ii) Das Zensieren und somit das Blockieren von Transaktionen anderer. (iii) Das Ändern der Protokollregeln. 
 

@@ -125,10 +125,7 @@ Diese Nachweise werden im Ledger registriert und vom gesamten Netzwerk kollektiv
 ~ \
 Nutzerzentrierte Identitätsmanagement-Lösungen erlauben es mit einer Web3-Wallet nicht nur eigene Tokens zu verwalten, sondern auch autonom den Zugriff auf personenbezogene Daten zu steuern.  \
 ~ \
-Die Wallet ist das digitale Äquivalent zu einer physischen Brieftasche. Eine Web3-Wallet kann zusätzlich zu dem Zugriff aufAsset-Tokens auch Berechtigungsnachweise verwalten, die von anderen Institutionen ausgestellt und von einem Distributed Ledger kollektiv verwaltet werden. Eine Web3-Wallet kann im Laufe der Zeit mit unterschiedlichen Berechtigungsnachweisen in Form von Tokens „gefüllt” werden: mit dem tokenisierten Führerschein, der tokenisierten Bankomatkarte, der tokenisierten Mitgliedschaft im Fitnessstudio, etc. 
-
-
-# Die Nachweise bleiben geheim, bis sich der Nutzer entscheiden, eine Information über sich selbst einer bestimmten Instanz im Netzwerk preiszugeben. Nutzer im Web3 können über die Wallet direkt steuern, welche Daten sie zu welchem Zeitpunkt mit der Außenwelt teilen. \
+Die Wallet ist das digitale Äquivalent zu einer physischen Brieftasche. Eine Web3-Wallet kann zusätzlich zu dem Zugriff aufAsset-Tokens auch Berechtigungsnachweise verwalten, die von anderen Institutionen ausgestellt und von einem Distributed Ledger kollektiv verwaltet werden. Eine Web3-Wallet kann im Laufe der Zeit mit unterschiedlichen Berechtigungsnachweisen in Form von Tokens „gefüllt” werden: mit dem tokenisierten Führerschein, der tokenisierten Bankomatkarte, der tokenisierten Mitgliedschaft im Fitnessstudio, etc. Die Nachweise bleiben geheim, bis sich der Nutzer entscheiden, eine Information über sich selbst einer bestimmten Instanz im Netzwerk preiszugeben. Nutzer im Web3 können über die Wallet direkt steuern, welche Daten sie zu welchem Zeitpunkt mit der Außenwelt teilen. \
  ~ \
 Der Nachweis der Zustimmung des Identitätsinhabers zur gemeinsamen Nutzung von Daten muss ebenfalls in einem Distributed Ledger registriert werden, damit diese Zustimmung öffentlich überprüft werden kann.  \
 ~

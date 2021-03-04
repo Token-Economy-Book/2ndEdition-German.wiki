@@ -1,0 +1,1 @@
+https://github.com/Token-Economy-Book/GermanTranslation/tree/main/grafiken
